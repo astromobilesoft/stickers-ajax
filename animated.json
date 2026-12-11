@@ -17,13 +17,6 @@
          "stickers":"4"
       },  
       {
-         "identifier":"sonido1",
-         "name":"Sonido 1",
-         "animated_sticker_pack":true,
-         "sound_sticker_pack":true,         
-         "stickers":"5"
-      },
-      {
          "identifier":"animated1",
          "name":"Animated 1",
          "animated_sticker_pack":true,
